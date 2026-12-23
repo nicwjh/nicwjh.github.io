@@ -28,4 +28,6 @@ Add a research entry to `_publications/`.
    Omit any optional field that does not apply. Do not add `permalink`, `excerpt`, `venue`, or `citation`; the Research page does not use them and papers have no standalone pages.
 4. Moving a paper from `wip` to `working` happens only when the draft is made public: change `category` to `working`, add `paperurl`, and remove `status`.
 5. No em dashes. Do not invent details.
-6. Run `bundle exec jekyll build` and confirm it succeeds, then show the user the new file and offer to commit and push.
+6. Do not build locally (not available on this machine). Run `ruby .claude/skills/preview/check.rb` to parse the front matter and check for em dashes and missing `/files/` links, and fix anything it reports.
+7. Show the user the new file and offer to commit and push.
+8. After pushing, run `ruby .claude/skills/preview/verify-live.rb /research/ "<Title>"` to confirm the GitHub Actions run passed and the entry is live.

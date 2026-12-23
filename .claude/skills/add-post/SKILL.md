@@ -17,4 +17,6 @@ description: Draft and add a blog post to the Blog tab of nicwong.com.
    ```
 
 3. Write in Nick's voice: direct, concise, no em dashes. Math can use `$...$` (MathJax is enabled). Images go in `images/` and are referenced as `/images/<file>`.
-4. Build with `bundle exec jekyll build`, then show the draft and wait for approval before committing and pushing.
+4. Do not build locally (not available on this machine). Run `ruby .claude/skills/preview/check.rb` to parse the front matter and check for em dashes, and fix anything it reports.
+5. Show the draft and wait for approval before committing and pushing.
+6. After pushing, run `ruby .claude/skills/preview/verify-live.rb /blog/ <permalink> "<Title>"` to confirm the GitHub Actions run passed and the post is live.
