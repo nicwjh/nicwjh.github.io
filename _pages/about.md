@@ -18,4 +18,4 @@ Previously, I earned my master's degree from MIT after completing undergraduate 
 **Research Interests**
 
 * Main fields: household finance, behavioral finance
-* Other interests: public economics, macro-finance
+* Other interests: public economics, macro-finance, AI and machine learning in finance
