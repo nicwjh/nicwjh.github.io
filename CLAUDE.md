@@ -43,8 +43,11 @@ The old site (Minimal Light theme) is archived in git history before the migrati
 ## Workflow
 
 1. Make the edit.
-2. Build locally to check it: `bundle exec jekyll build` (or `bundle exec jekyll serve` and open http://localhost:4000). Fix any Liquid/YAML errors before committing.
+2. Check it without building: validate `_config.yml` and all YAML front matter by parsing them, and check for em dashes and leftover template text. The `preview` skill has the exact commands. Fix any errors before committing.
 3. Commit with a short imperative message (e.g. `Add LLM equity research entry`) and push to `main`. GitHub Pages redeploys in about a minute.
+4. Verify the live site: check that the GitHub Actions run for the commit passed, then fetch the affected pages on nicwong.com and confirm the change is there.
+
+Local Jekyll builds are not available on this machine (system Ruby 2.6, no Homebrew or Docker), so do not run `bundle install` or `bundle exec jekyll build`. If Ruby 3.x is ever installed, `bundle exec jekyll serve` works for a local preview at http://localhost:4000.
 
 Do not open pull requests against the upstream academicpages repo. Do not edit `_layouts/`, `_includes/`, or `_sass/` unless explicitly asked for a design change.
 
